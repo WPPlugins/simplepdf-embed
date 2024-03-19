@@ -5,7 +5,7 @@ Plugin URI:        https://simplePDF.eu/embed
 Author:            SimplePDF.eu
 Author URI:        https://simplePDF.eu
 Description:       Your visitors can fill & sign PDFs without leaving your website.
-Version:           1.0.0
+Version:           1.1.0
 License:           GPL v2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 */
@@ -83,7 +83,7 @@ function enqueue_simplepdf_script() {
       $plugin_url = plugin_dir_url(__FILE__);
       $script_src = $plugin_url . 'build/web-embed-pdf.js';
 
-      wp_enqueue_script('simplepdf-web-embed-pdf', $script_src, array(), '1.6.3', true);
+      wp_enqueue_script('simplepdf-web-embed-pdf', $script_src, array(), '1.7.0', true);
 
       $company_identifier = get_option('simplepdf_company_identifier');
       $companyIdentifier = empty($company_identifier) ? 'wordpress' : $company_identifier;

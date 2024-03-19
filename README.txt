@@ -2,7 +2,7 @@
 Contributors:      bendersej
 Tags:              pdf, embed pdf, fill & sign PDF, pdf editor
 Tested up to:      6.4.3
-Stable tag:        1.0.0
+Stable tag:        1.1.0
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires at least: 5.8
@@ -84,4 +84,6 @@ Our Github repository contains both the code for the Wordpress plugin as well as
 
 = 1.0.0 =
 * Initial release
+= 1.1.0 =
+* Add support for SimplePDF form links
 
