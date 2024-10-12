@@ -2,7 +2,7 @@
 Contributors:      bendersej
 Tags:              pdf, embed pdf, fill & sign PDF, pdf editor
 Tested up to:      6.4.3
-Stable tag:        1.1.0
+Stable tag:        1.1.1
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires at least: 5.8
@@ -12,14 +12,14 @@ Your visitors can fill & sign PDFs without leaving your website.
 
 == Description ==
 
-A lightweight plugin that automatically opens any PDF file with SimplePDF.eu: allowing your visitors to fill and edit PDFs (merge, rotate, delete pages) without leaving your website.
+A lightweight plugin that automatically opens any PDF file with SimplePDF: allowing your visitors to fill and edit PDFs (merge, rotate, delete pages) without leaving your website.
 
 == Try it out! ==
 
 https://wordpress.simplepdf.co/
 
 == Features ==
-- Any .pdf link on your website is automatically opened with SimplePDF.eu
+- Any .pdf link on your website is automatically opened with SimplePDF
 - Add text, checkboxes, pictures, signatures to PDFs
 - Fill fillable form
 - Add, delete, rotate, merge PDFs
@@ -44,13 +44,13 @@ e.g.
 
 1. Install using the WordPress built-in Plugin installer, or Extract the zip file and drop the contents in the wp-content/plugins/ directory of your WordPress installation.
 2. Activate the plugin through the ‘Plugins’ menu in WordPress.
-3. Optional: Go to Settings > SimplePDF Embed and enter your "Company Identifier" (requires a SimplePDF.eu account)
+3. Optional: Go to Settings > SimplePDF Embed and enter your "Company Identifier" (requires a SimplePDF account)
 4. Now any PDF links in your wordpress pages are opened using SimplePDF (you can disable this behaviour in the settings: see 3.)
 
 == Frequently Asked Questions ==
 = I have installed the plugin: what should I do next? =
 
-All the existing PDF files will now open with SimplePDF.eu.
+All the existing PDF files will now open with SimplePDF.
 
 If you wish to add new PDFs to your website, simply upload them to your Wordpress, copy the link and add it as a link to any page or paragraph in your wordpress.
 
@@ -72,7 +72,7 @@ With an account, the filled in documents will be automatically transmitted to yo
 
 = Where should I submit my feature request or bug report? =
 
-Feel free to reach out to us at wordpress@simplepdf.eu!
+Feel free to reach out to us at wordpress@simplepdf.com!
 
 = Where can I see the code? =
 
@@ -86,4 +86,6 @@ Our Github repository contains both the code for the Wordpress plugin as well as
 * Initial release
 = 1.1.0 =
 * Add support for SimplePDF form links
+= 1.1.1 =
+* Move to SimplePDF.com (from SimplePDF.eu)
 

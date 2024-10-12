@@ -1,11 +1,11 @@
 <?php
 /*
 Plugin Name:       SimplePDF Embed
-Plugin URI:        https://simplePDF.eu/embed
-Author:            SimplePDF.eu
-Author URI:        https://simplePDF.eu
+Plugin URI:        https://simplepdf.com/embed
+Author:            SimplePDF
+Author URI:        https://simplepdf.com
 Description:       Your visitors can fill & sign PDFs without leaving your website.
-Version:           1.1.0
+Version:           1.1.1
 License:           GPL v2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 */
@@ -67,11 +67,11 @@ function simplepdf_auto_open_pdf_callback() {
 function simplepdf_company_identifier_callback() {
     $value = get_option('simplepdf_company_identifier');
     echo '<input type="text" name="simplepdf_company_identifier" value="' . esc_attr($value) . '">';
-    echo '<p style="margin-top: 8px; margin-bottom: 8px"><b>Signup to get your own company identifier: <a href="https://simplePDF.eu/embed#wp" target="_blank">SimplePDF.eu/embed</a>.</b></p>';
+    echo '<p style="margin-top: 8px; margin-bottom: 8px"><b>Signup to get your own company identifier: <a href="https://simplepdf.com/embed#wp" target="_blank">SimplePDF/embed</a>.</b></p>';
     echo '<ul style="list-style: circle;padding-left: 20px;">';
-    echo '<li><a href="https://simplepdf.eu/help/how-to/customize-the-pdf-editor-and-add-branding#wp" target="_blank">Use your own branding and loading</a></li>';
-    echo '<li><a href="https://simplepdf.eu/help/how-to/get-email-notifications-for-pdf-form-submissions#wp" target="_blank">Automatically receive the submissions in your inbox</a></li>';
-    echo '<li><a href="https://simplepdf.eu/help/how-to/customize-the-pdf-editor-and-add-branding#wp" target="_blank">Customize the editor: show or hide specific fields</a></li>';
+    echo '<li><a href="https://simplepdf.com/help/how-to/customize-the-pdf-editor-and-add-branding#wp" target="_blank">Use your own branding and loading</a></li>';
+    echo '<li><a href="https://simplepdf.com/help/how-to/get-email-notifications-for-pdf-form-submissions#wp" target="_blank">Automatically receive the submissions in your inbox</a></li>';
+    echo '<li><a href="https://simplepdf.com/help/how-to/customize-the-pdf-editor-and-add-branding#wp" target="_blank">Customize the editor: show or hide specific fields</a></li>';
     echo '</ul>';
 }
 
@@ -83,7 +83,7 @@ function enqueue_simplepdf_script() {
       $plugin_url = plugin_dir_url(__FILE__);
       $script_src = $plugin_url . 'build/web-embed-pdf.js';
 
-      wp_enqueue_script('simplepdf-web-embed-pdf', $script_src, array(), '1.7.0', true);
+      wp_enqueue_script('simplepdf-web-embed-pdf', $script_src, array(), '1.7.2', true);
 
       $company_identifier = get_option('simplepdf_company_identifier');
       $companyIdentifier = empty($company_identifier) ? 'wordpress' : $company_identifier;
